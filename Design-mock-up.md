@@ -10,3 +10,8 @@
 
 
 <img width="409" alt="Search page" src="https://github.com/Frederic789/Event-Finder/assets/113332830/26425499-be0d-4d6d-9cae-6b9f783be932">
+
+
+# Profile page
+<img width="409" alt="Profile page" src="https://github.com/Frederic789/Event-Finder/assets/113332830/4707c0ce-69c2-4bec-822e-019f8a28e488">
+
