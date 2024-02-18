@@ -1,9 +1,8 @@
 # Home Screen1 & 2 
 
+<img width="212" alt="Screenshot 2024-02-17 at 10 53 53 PM" src="https://github.com/Frederic789/Event-Finder/assets/113332830/3904e77d-be65-4041-ad78-5c0bda8ccfec">
 
 
-<img width="409" alt="home screen 1" src="https://github.com/Frederic789/Event-Finder/assets/113332830/15cf1ec2-4163-455f-a8dd-8e92c747db0b">
-<img width="409" alt="home screen 2" src="https://github.com/Frederic789/Event-Finder/assets/113332830/09092560-9b0a-48ee-bc2b-33974a1e3574">
 
 
 # Search page
@@ -13,5 +12,6 @@
 
 
 # Profile page
-<img width="409" alt="Profile page" src="https://github.com/Frederic789/Event-Finder/assets/113332830/4707c0ce-69c2-4bec-822e-019f8a28e488">
+<img width="215" alt="Screenshot 2024-02-17 at 11 05 27 PM" src="https://github.com/Frederic789/Event-Finder/assets/113332830/a2a80cdc-f5cb-41d8-b1e3-aa1e9a04f9e9">
+
 
