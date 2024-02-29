@@ -1,6 +1,7 @@
 # Home Screen1 & 2 
 
-<img width="212" alt="Screenshot 2024-02-17 at 10 53 53 PM" src="https://github.com/Frederic789/Event-Finder/assets/113332830/3904e77d-be65-4041-ad78-5c0bda8ccfec">
+
+<img width="221" alt="Screenshot 2024-02-29 at 5 18 00 AM" src="https://github.com/Frederic789/Event-Finder/assets/113332830/e45e5de7-ba0b-4a13-85f1-1e53cb404e4f">
 
 
 
